@@ -1,0 +1,117 @@
+# ROS 2 Interface Contracts: The Robotic Nervous System (ROS 2)
+
+## Overview
+This document defines the ROS 2 interface contracts for the educational examples in the module. These contracts specify the message types, service interfaces, and action definitions that the examples will use.
+
+## Topic Interfaces
+
+### Sensor Data Topics
+- **Topic Name**: `/sensor/joint_states`
+- **Message Type**: `sensor_msgs/JointState`
+- **Description**: Publishes joint position, velocity, and effort data from robot sensors
+- **Publisher**: Robot controller or simulation
+- **Subscribers**: AI agents that need to know joint states
+
+### Command Topics
+- **Topic Name**: `/cmd/velocity`
+- **Message Type**: `geometry_msgs/Twist`
+- **Description**: Commands for robot movement (linear and angular velocity)
+- **Publisher**: AI agents or control nodes
+- **Subscribers**: Robot base controller
+
+### AI Agent Status Topics
+- **Topic Name**: `/ai_agent/status`
+- **Message Type**: `std_msgs/String`
+- **Description**: Reports the current status of the AI agent
+- **Publisher**: AI agent nodes
+- **Subscribers**: Monitoring nodes
+
+## Service Interfaces
+
+### Robot Control Service
+- **Service Name**: `/robot_control/move_to_pose`
+- **Request Type**: `geometry_msgs/Pose` (target pose)
+- **Response Type**: `std_srvs/TriggerResponse` (success/failure)
+- **Server**: Robot controller
+- **Client**: AI agent nodes
+- **Description**: Moves robot to specified pose
+
+### Sensor Calibration Service
+- **Service Name**: `/sensors/calibrate`
+- **Request Type**: `std_srvs/EmptyRequest`
+- **Response Type**: `std_srvs/TriggerResponse`
+- **Server**: Sensor nodes
+- **Client**: Calibration nodes
+- **Description**: Calibrates sensors
+
+## Action Interfaces
+
+### Navigation Action
+- **Action Name**: `/navigate_to_goal`
+- **Goal Type**: `nav_msgs/MoveBaseActionGoal`
+- **Feedback Type**: `nav_msgs/MoveBaseActionFeedback`
+- **Result Type**: `nav_msgs/MoveBaseActionResult`
+- **Server**: Navigation stack
+- **Client**: AI agent nodes
+- **Description**: Long-running navigation task to reach a goal position
+
+### Manipulation Action
+- **Action Name**: `/manipulation/grasp_object`
+- **Goal Type**: `control_msgs/GripperCommandActionGoal`
+- **Feedback Type**: `control_msgs/GripperCommandActionFeedback`
+- **Result Type**: `control_msgs/GripperCommandActionResult`
+- **Server**: Manipulator controller
+- **Client**: AI agent nodes
+- **Description**: Grasping action for manipulation tasks
+
+## URDF Model Interface
+
+### Model Parameters
+- **Parameter Name**: `robot_description`
+- **Type**: `string`
+- **Description**: XML string containing the URDF model definition
+- **Usage**: Loaded by robot_state_publisher to broadcast transforms
+
+## Example Node Interfaces
+
+### AI Agent Bridge Node
+- **Name**: `ai_agent_bridge`
+- **Publishers**:
+  - `/cmd/velocity` (geometry_msgs/Twist)
+  - `/ai_agent/status` (std_msgs/String)
+- **Subscribers**:
+  - `/sensor/joint_states` (sensor_msgs/JointState)
+  - `/sensor/imu` (sensor_msgs/Imu)
+- **Services**:
+  - `/robot_control/move_to_pose` (geometry_msgs/Pose)
+- **Actions**:
+  - `/navigate_to_goal` (nav_msgs/MoveBaseAction)
+
+### Simulation Bridge Node
+- **Name**: `simulation_bridge`
+- **Publishers**:
+  - `/sensor/joint_states` (sensor_msgs/JointState)
+  - `/sensor/tf` (tf2_msgs/TFMessage)
+- **Subscribers**:
+  - `/cmd/velocity` (geometry_msgs/Twist)
+  - `/cmd/joint_positions` (std_msgs/Float64MultiArray)
+
+## Quality of Service (QoS) Profiles
+
+### Sensor Data
+- **Reliability**: Reliable
+- **Durability**: Volatile
+- **History**: Keep last 10
+- **Rate**: As fast as sensor provides
+
+### Command Data
+- **Reliability**: Reliable
+- **Durability**: Volatile
+- **History**: Keep last 1
+- **Rate**: Up to 50Hz
+
+### Status Updates
+- **Reliability**: Best effort
+- **Durability**: Volatile
+- **History**: Keep last 1
+- **Rate**: Up to 1Hz
