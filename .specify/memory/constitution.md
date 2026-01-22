@@ -1,55 +1,42 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- SYNC IMPACT REPORT
+Version change: N/A (initial version) → 1.0.0
+Modified principles: N/A (new principles)
+Added sections: All sections (initial creation)
+Removed sections: N/A
+Templates requiring updates: ✅ verified - .specify/templates/plan-template.md, .specify/templates/spec-template.md, .specify/templates/tasks-template.md
+Follow-up TODOs: None
+-->
+
+# AI/Spec-Driven Technical Book with Embedded RAG Chatbot Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Specification-First Development
+All features and functionality must be derived from explicit specifications; No implementation without a corresponding spec; Changes to behavior require spec updates first; All code must align with documented requirements
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### AI-Native Authorship
+Claude Code and AI tools are primary authoring mechanisms for content and code; All technical explanations must be verified through AI validation; Code examples must be AI-reviewed for correctness and current best practices
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Technical Accuracy and Implementation Fidelity
+All technical content must be correct, current, and verifiable; Code examples must be runnable and aligned with the final implementation; All explanations must be factually accurate and tested
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Reproducibility and Deployability
+All systems must be fully reproducible from documentation; End-to-end deployment must be achievable by third parties; All infrastructure and dependencies must be clearly documented and accessible
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Integrated AI Tooling
+Tight integration between content and interactive AI tooling is required; RAG chatbot must be embedded directly into the published book UI; All AI features must be non-hallucinatory and grounded in source content
 
-### [PRINCIPLE_6_NAME]
+### Quality and Validation
+All code paths must be reviewed for correctness; Chatbot answers must be validated against source text; Zero tolerance for broken links and build errors; All features must be tested with direct factual queries, conceptual questions, and user-selected text constraints
 
+## Content and Technical Standards
+Content must be authored in Markdown-first format with consistent formatting; Code examples must be runnable and tested; Writing style must be clear, instructional, and developer-focused; Audience is software engineers, AI engineers, and advanced students; All technical explanations must be current and verifiable
 
-[PRINCIPLE__DESCRIPTION]
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Development and Deployment Workflow
+Documentation framework uses Docusaurus; Deployment target is GitHub Pages; All infrastructure choices must be documented; Free-tier compatible architecture required where possible; Repository must include clear setup instructions for third-party deployment
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+Constitution supersedes all other practices; All implementations must verify compliance with these principles; Amendments require documentation, approval, and migration plan; All code reviews must check for constitution compliance
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-25 | **Last Amended**: 2025-12-25

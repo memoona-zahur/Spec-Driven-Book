@@ -208,3 +208,12 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 
 ## Code Standards
 See `.specify/memory/constitution.md` for code quality, testing, performance, security, and architecture principles.
+
+## Active Technologies
+- Python 3.10+ (for ROS 2 Humble Hawksbill compatibility), JavaScript/TypeScript (for Docusaurus), Markdown for documentation + Docusaurus framework, ROS 2 Humble Hawksbill, rclpy Python client library, Gazebo for simulation (001-ros2-nervous-system)
+- Documentation files stored as Markdown in Docusaurus structure, no persistent data storage required (001-ros2-nervous-system)
+- Markdown, JavaScript/TypeScript (for Docusaurus), Python 3.10+ (for ROS 2/Gazebo integration examples) + Docusaurus v3.x, Node.js 18+, npm, Gazebo simulation environment, Unity (for reference) (002-digital-twin)
+- Files (Markdown documentation stored in repository) (002-digital-twin)
+
+## Recent Changes
+- 001-ros2-nervous-system: Added Python 3.10+ (for ROS 2 Humble Hawksbill compatibility), JavaScript/TypeScript (for Docusaurus), Markdown for documentation + Docusaurus framework, ROS 2 Humble Hawksbill, rclpy Python client library, Gazebo for simulation
