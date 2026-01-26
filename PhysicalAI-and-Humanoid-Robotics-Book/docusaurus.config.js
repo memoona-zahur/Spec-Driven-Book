@@ -54,10 +54,10 @@ const config = {
       image: 'img/docusaurus-social-card.jpg',
       navbar: {
         title: 'Physical AI & Humanoid Robotics',
-        /* logo: {
-          alt: 'Physical AI Logo',
-          src: 'img/logo.svg',
-        }, */
+        logo: {
+          alt: 'Physical AI Book Cover',
+          src: 'img/book-cover.png',
+        },
         items: [
           {
             type: 'docSidebar',
