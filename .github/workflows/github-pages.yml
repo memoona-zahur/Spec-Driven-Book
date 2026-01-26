@@ -1,0 +1,46 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  deploy:
+    name: Deploy to GitHub Pages
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        fetch-depth: 0
+
+    - name: Setup Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: 18
+        cache: npm
+        cache-dependency-path: PhysicalAI-and-Humanoid-Robotics-Book/package-lock.json
+
+    - name: Install dependencies
+      run: |
+        cd PhysicalAI-and-Humanoid-Robotics-Book
+        npm ci
+
+    - name: Build website
+      run: |
+        cd PhysicalAI-and-Humanoid-Robotics-Book
+        npm run build
+
+    # Popular action to deploy to GitHub Pages:
+    # Docs: https://github.com/peaceiris/actions-gh-pages#%EF%B8%8F-docusaurus
+    - name: Deploy to GitHub Pages
+      uses: peaceiris/actions-gh-pages@v3
+      with:
+        github_token: ${{ secrets.GITHUB_TOKEN }}
+        # Build output to publish to the `gh-pages` branch:
+        publish_dir: ./PhysicalAI-and-Humanoid-Robotics-Book/build
+        # The following lines assign commit authorship to the official
+        # GH-Actions bot for deploys from the `main` branch:
+        publish_branch: gh-pages
+        force_orphan: true

@@ -9,14 +9,14 @@ const config = {
   favicon: 'img/favicon.ico',
 
   // Set the production url of your site here
-  url: 'https://physicalai.panaversity.org',
+  url: 'https://memoona-zahur.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/',
+  baseUrl: '/Spec-Driven-Book/',
 
   // GitHub pages deployment config.
-  organizationName: 'PhysicalAI', // Usually your GitHub org/user name.
-  projectName: 'PhysicalAI-and-Humanoid-Robotics-Book', // Usually your repo name.
+  organizationName: 'memoona-zahur', // Usually your GitHub org/user name.
+  projectName: 'Spec-Driven-Book', // Usually your repo name.
 
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
