@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-ui-decisions" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.1.0">
+<title data-rh="true">UI Decisions &amp; Customizations | Physical AI and Humanoid Robotics Book</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://physicalai-humanoid-book.vercel.app/img/docusaurus-social-card.jpg"><meta data-rh="true" name="twitter:image" content="https://physicalai-humanoid-book.vercel.app/img/docusaurus-social-card.jpg"><meta data-rh="true" property="og:url" content="https://physicalai-humanoid-book.vercel.app/ui-decisions"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="UI Decisions &amp; Customizations | Physical AI and Humanoid Robotics Book"><meta data-rh="true" name="description" content="This document outlines the key UI decisions and customizations made for the Physical AI and Humanoid Robotics Book, following Agent Factory design principles."><meta data-rh="true" property="og:description" content="This document outlines the key UI decisions and customizations made for the Physical AI and Humanoid Robotics Book, following Agent Factory design principles."><link data-rh="true" rel="icon" href="/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://physicalai-humanoid-book.vercel.app/ui-decisions"><link data-rh="true" rel="alternate" href="https://physicalai-humanoid-book.vercel.app/ui-decisions" hreflang="en"><link data-rh="true" rel="alternate" href="https://physicalai-humanoid-book.vercel.app/ui-decisions" hreflang="x-default"><link data-rh="true" rel="preconnect" href="https://VQHJP5RH1F-dsn.algolia.net" crossorigin="anonymous"><link rel="search" type="application/opensearchdescription+xml" title="Physical AI and Humanoid Robotics Book" href="/opensearch.xml"><link rel="stylesheet" href="/assets/css/styles.add548fc.css">
+<script src="/assets/js/runtime~main.0f8e75c1.js" defer="defer"></script>
+<script src="/assets/js/main.40480125.js" defer="defer"></script>
+</head>
+<body class="navigation-with-keyboard">
+<script>!function(){function t(t){document.documentElement.setAttribute("data-theme",t)}var e=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return localStorage.getItem("theme")}catch(t){}}();null!==e?t(e):window.matchMedia("(prefers-color-scheme: dark)").matches?t("dark"):(window.matchMedia("(prefers-color-scheme: light)").matches,t("light"))}(),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><div class="navbar-wrapper"><nav aria-label="Main" class="navbar navbar--fixed-top"><div class="navbar__inner"><div class="navbar__items"><button aria-label="Toggle navigation bar" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="/"><b class="navbar__title text--truncate">Physical AI &amp; Humanoid Robotics</b></a><a class="navbar__item navbar__link" href="/module1/">Modules</a></div><div class="navbar__items navbar__items--right"><a href="https://github.com/PhysicalAI/PhysicalAI-and-Humanoid-Robotics-Book" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link">GitHub<svg width="13.5" height="13.5" aria-hidden="true" viewBox="0 0 24 24" class="iconExternalLink_nPIU"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"></path></svg></a><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type="button" disabled="" title="Switch between dark and light mode (currently light mode)" aria-label="Switch between dark and light mode (currently light mode)" aria-live="polite"><svg viewBox="0 0 24 24" width="24" height="24" class="lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" class="darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg></button></div><div class="navbarSearchContainer_Bca1"><button type="button" class="DocSearch DocSearch-Button" aria-label="Search (Command+K)"><span class="DocSearch-Button-Container"><svg width="20" height="20" class="DocSearch-Search-Icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M14.386 14.386l4.0877 4.0877-4.0877-4.0877c-2.9418 2.9419-7.7115 2.9419-10.6533 0-2.9419-2.9418-2.9419-7.7115 0-10.6533 2.9418-2.9419 7.7115-2.9419 10.6533 0 2.9419 2.9418 2.9419 7.7115 0 10.6533z" stroke="currentColor" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="DocSearch-Button-Placeholder">Search</span></span><span class="DocSearch-Button-Keys"></span></button></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav></div><div id="__docusaurus_skipToContent_fallback" class="main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><main class="docMainContainer_TBSr docMainContainerEnhanced_lQrH"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><h1>UI Decisions &amp; Customizations<a href="#ui-decisions--customizations" class="anchor_q0b4 anchor" aria-label="Direct link to h1 &quot;UI Decisions &amp; Customizations&quot;">#</a></h1>
+<p>This document outlines the key UI decisions and customizations made for the Physical AI and Humanoid Robotics Book, following Agent Factory design principles.</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="design-philosophy">Design Philosophy<a href="#design-philosophy" class="anchor_q0b4 anchor" aria-label="Direct link to h2 &quot;Design Philosophy&quot;">#</a><a href="#design-philosophy" class="hash-link" aria-label="Direct link to design-philosophy" title="Direct link to design-philosophy">​</a></h2>
+<p>Our UI follows the Agent Factory-inspired design system with:</p>
+<ul>
+<li><strong>Clean, minimal aesthetic</strong> - Uncluttered interfaces that prioritize content</li>
+<li><strong>Strong typographic hierarchy</strong> - Clear visual distinction between content levels</li>
+<li><strong>Thoughtful spacing</strong> - Generous whitespace for improved readability</li>
+<li><strong>Premium visual design</strong> - Subtle gradients, shadows, and interactive elements</li>
+<li><strong>Responsive-first approach</strong> - Mobile-optimized experiences</li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="color-palette">Color Palette<a href="#color-palette" class="anchor_q0b4 anchor" aria-label="Direct link to h2 &quot;Color Palette&quot;">#</a><a href="#color-palette" class="hash-link" aria-label="Direct link to color-palette" title="Direct link to color-palette">​</a></h2>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="primary-colors">Primary Colors<a href="#primary-colors" class="anchor_q0b4 anchor" aria-label="Direct link to h3 &quot;Primary Colors&quot;">#</a><a href="#primary-colors" class="hash-link" aria-label="Direct link to primary-colors" title="Direct link to primary-colors">​</a></h3>
+<ul>
+<li><strong>Deep Navy</strong>: <code>#002855</code> (Primary brand color)</li>
+<li><strong>Darker Navy</strong>: <code>#002040</code> (Darker accents)</li>
+<li><strong>Darkest Navy</strong>: <code>#001020</code> (Deepest elements)</li>
+<li><strong>Lighter Navy</strong>: <code>#003670</code> (Lighter accents)</li>
+<li><strong>Lightest Navy</strong>: <code>#0050a0</code> (Lightest elements)</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="accent-colors">Accent Colors<a href="#accent-colors" class="anchor_q0b4 anchor" aria-label="Direct link to h3 &quot;Accent Colors&quot;">#</a><a href="#accent-colors" class="hash-link" aria-label="Direct link to accent-colors" title="Direct link to accent-colors">​</a></h3>
+<ul>
+<li><strong>Accent Cyan</strong>: <code>#00d4ff</code> (Highlights and interactive elements)</li>
+<li><strong>Accent Teal</strong>: <code>#14b8a6</code> (Secondary highlights)</li>
+<li><strong>Accent Glow</strong>: <code>rgba(0, 212, 255, 0.15)</code> (Subtle background effects)</li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="typography">Typography<a href="#typography" class="anchor_q0b4 anchor" aria-label="Direct link to h2 &quot;Typography&quot;">#</a><a href="#typography" class="hash-link" aria-label="Direct link to typography" title="Direct link to typography">​</a></h2>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="font-families">Font Families<a href="#font-families" class="anchor_q0b4 anchor" aria-label="Direct link to h3 &quot;Font Families&quot;">#</a><a href="#font-families" class="hash-link" aria-label="Direct link to font-families" title="Direct link to font-families">​</a></h3>
+<ul>
+<li><strong>Body Text</strong>: Inter (Variable weights 400-900)</li>
+<li><strong>Monospace</strong>: JetBrains Mono (For code and technical content)</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="hierarchy">Hierarchy<a href="#hierarchy" class="anchor_q0b4 anchor" aria-label="Direct link to h3 &quot;Hierarchy&quot;">#</a><a href="#hierarchy" class="hash-link" aria-label="Direct link to hierarchy" title="Direct link to hierarchy">​</a></h3>
+<ul>
+<li><strong>H1</strong>: 2.75rem, Weight 800, Letter spacing -0.03em</li>
+<li><strong>H2</strong>: 2rem, Weight 700, Letter spacing -0.02em</li>
+<li><strong>H3</strong>: 1.5rem, Weight 600, Letter spacing -0.01em</li>
+<li><strong>Body</strong>: 1.125rem, Line height 1.8, Weight 450</li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="navigation-patterns">Navigation Patterns<a href="#navigation-patterns" class="anchor_q0b4 anchor" aria-label="Direct link to h2 &quot;Navigation Patterns&quot;">#</a><a href="#navigation-patterns" class="hash-link" aria-label="Direct link to navigation-patterns" title="Direct link to navigation-patterns">​</a></h2>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="sidebar-behavior">Sidebar Behavior<a href="#sidebar-behavior" class="anchor_q0b4 anchor" aria-label="Direct link to h3 &quot;Sidebar Behavior&quot;">#</a><a href="#sidebar-behavior" class="hash-link" aria-label="Direct link to sidebar-behavior" title="Direct link to sidebar-behavior">​</a></h3>
+<ul>
+<li><strong>Sticky Positioning</strong>: Sidebar remains visible during scrolling</li>
+<li><strong>Collapsible Groups</strong>: Hierarchical content organization</li>
+<li><strong>Visual Indicators</strong>: Active items highlighted with primary color</li>
+<li><strong>Smooth Transitions</strong>: 0.2s ease transitions for interactions</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="breadcrumb-navigation">Breadcrumb Navigation<a href="#breadcrumb-navigation" class="anchor_q0b4 anchor" aria-label="Direct link to h3 &quot;Breadcrumb Navigation&quot;">#</a><a href="#breadcrumb-navigation" class="hash-link" aria-label="Direct link to breadcrumb-navigation" title="Direct link to breadcrumb-navigation">​</a></h3>
+<ul>
+<li><strong>Contextual Path</strong>: Shows current location in documentation hierarchy</li>
+<li><strong>Clean Typography</strong>: Subtle visual hierarchy</li>
+<li><strong>Responsive</strong>: Adapts to mobile screens</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="table-of-contents">Table of Contents<a href="#table-of-contents" class="anchor_q0b4 anchor" aria-label="Direct link to h3 &quot;Table of Contents&quot;">#</a><a href="#table-of-contents" class="hash-link" aria-label="Direct link to table-of-contents" title="Direct link to table-of-contents">​</a></h3>
+<ul>
+<li><strong>Right-Side Sticky</strong>: Remains visible during long-page scrolling</li>
+<li><strong>Auto Highlighting</strong>: Current section highlighted as user scrolls</li>
+<li><strong>Progressive Disclosure</strong>: Nested items expand/collapse</li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="component-library">Component Library<a href="#component-library" class="anchor_q0b4 anchor" aria-label="Direct link to h2 &quot;Component Library&quot;">#</a><a href="#component-library" class="hash-link" aria-label="Direct link to component-library" title="Direct link to component-library">​</a></h2>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="chapter-intro-blocks">Chapter Intro Blocks<a href="#chapter-intro-blocks" class="anchor_q0b4 anchor" aria-label="Direct link to h3 &quot;Chapter Intro Blocks&quot;">#</a><a href="#chapter-intro-blocks" class="hash-link" aria-label="Direct link to chapter-intro-blocks" title="Direct link to chapter-intro-blocks">​</a></h3>
+<ul>
+<li><strong>Purpose</strong>: Consistent introduction format for chapters</li>
+<li><strong>Features</strong>: Title, description, learning objectives, duration estimates</li>
+<li><strong>Styling</strong>: Premium gradient backgrounds with subtle borders</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="callout-blocks">Callout Blocks<a href="#callout-blocks" class="anchor_q0b4 anchor" aria-label="Direct link to h3 &quot;Callout Blocks&quot;">#</a><a href="#callout-blocks" class="hash-link" aria-label="Direct link to callout-blocks" title="Direct link to callout-blocks">​</a></h3>
+<ul>
+<li><strong>Types</strong>: Note, Warning, Info, Tip, Danger</li>
+<li><strong>Visual Differentiation</strong>: Color-coded backgrounds</li>
+<li><strong>Consistency</strong>: Uniform styling across all callout types</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="navigation-cards">Navigation Cards<a href="#navigation-cards" class="anchor_q0b4 anchor" aria-label="Direct link to h3 &quot;Navigation Cards&quot;">#</a><a href="#navigation-cards" class="hash-link" aria-label="Direct link to navigation-cards" title="Direct link to navigation-cards">​</a></h3>
+<ul>
+<li><strong>Purpose</strong>: Previous/Next chapter navigation</li>
+<li><strong>Design</strong>: Clean cards with directional indicators</li>
+<li><strong>Accessibility</strong>: Proper ARIA labels and keyboard navigation</li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="interactive-elements">Interactive Elements<a href="#interactive-elements" class="anchor_q0b4 anchor" aria-label="Direct link to h2 &quot;Interactive Elements&quot;">#</a><a href="#interactive-elements" class="hash-link" aria-label="Direct link to interactive-elements" title="Direct link to interactive-elements">​</a></h2>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="buttons">Buttons<a href="#buttons" class="anchor_q0b4 anchor" aria-label="Direct link to h3 &quot;Buttons&quot;">#</a><a href="#buttons" class="hash-link" aria-label="Direct link to buttons" title="Direct link to buttons">​</a></h3>
+<ul>
+<li><strong>Primary</strong>: Gradient backgrounds with shadow effects</li>
+<li><strong>Secondary</strong>: Outlined with hover effects</li>
+<li><strong>Transitions</strong>: Smooth 0.3s cubic-bezier animations</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="links">Links<a href="#links" class="anchor_q0b4 anchor" aria-label="Direct link to h3 &quot;Links&quot;">#</a><a href="#links" class="hash-link" aria-label="Direct link to links" title="Direct link to links">​</a></h3>
+<ul>
+<li><strong>Underline Effects</strong>: Subtle underline on hover</li>
+<li><strong>Color Transitions</strong>: Smooth color changes</li>
+<li><strong>Accessibility</strong>: Proper focus states</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="forms--inputs">Forms &amp; Inputs<a href="#forms--inputs" class="anchor_q0b4 anchor" aria-label="Direct link to h3 &quot;Forms &amp; Inputs&quot;">#</a><a href="#forms--inputs" class="hash-link" aria-label="Direct link to forms--inputs" title="Direct link to forms--inputs">​</a></h3>
+<ul>
+<li><strong>Modern Styling</strong>: Rounded corners and subtle shadows</li>
+<li><strong>Feedback States</strong>: Clear validation and interaction feedback</li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="responsive-design">Responsive Design<a href="#responsive-design" class="anchor_q0b4 anchor" aria-label="Direct link to h2 &quot;Responsive Design&quot;">#</a><a href="#responsive-design" class="hash-link" aria-label="Direct link to responsive-design" title="Direct link to responsive-design">​</a></h2>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="breakpoints">Breakpoints<a href="#breakpoints" class="anchor_q0b4 anchor" aria-label="Direct link to h3 &quot;Breakpoints&quot;">#</a><a href="#breakpoints" class="hash-link" aria-label="Direct link to breakpoints" title="Direct link to breakpoints">​</a></h3>
+<ul>
+<li><strong>Mobile</strong>: Up to 480px</li>
+<li><strong>Tablet</strong>: Up to 768px</li>
+<li><strong>Desktop</strong>: 997px and above</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="adaptive-features">Adaptive Features<a href="#adaptive-features" class="anchor_q0b4 anchor" aria-label="Direct link to h3 &quot;Adaptive Features&quot;">#</a><a href="#adaptive-features" class="hash-link" aria-label="Direct link to adaptive-features" title="Direct link to adaptive-features">​</a></h3>
+<ul>
+<li><strong>Flexible Grids</strong>: Content adjusts to screen size</li>
+<li><strong>Touch Optimization</strong>: Larger tap targets for mobile</li>
+<li><strong>Performance</strong>: Optimized assets and lazy loading</li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="dark-mode">Dark Mode<a href="#dark-mode" class="anchor_q0b4 anchor" aria-label="Direct link to h2 &quot;Dark Mode&quot;">#</a><a href="#dark-mode" class="hash-link" aria-label="Direct link to dark-mode" title="Direct link to dark-mode">​</a></h2>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="color-adjustments">Color Adjustments<a href="#color-adjustments" class="anchor_q0b4 anchor" aria-label="Direct link to h3 &quot;Color Adjustments&quot;">#</a><a href="#color-adjustments" class="hash-link" aria-label="Direct link to color-adjustments" title="Direct link to color-adjustments">​</a></h3>
+<ul>
+<li><strong>Inverted Palette</strong>: Light text on dark backgrounds</li>
+<li><strong>Preserved Branding</strong>: Colors adapted to maintain brand identity</li>
+<li><strong>Accessibility</strong>: Maintained contrast ratios</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="transition">Transition<a href="#transition" class="anchor_q0b4 anchor" aria-label="Direct link to h3 &quot;Transition&quot;">#</a><a href="#transition" class="hash-link" aria-label="Direct link to transition" title="Direct link to transition">​</a></h3>
+<ul>
+<li><strong>Smooth Switching</strong>: 0.3s transition between modes</li>
+<li><strong>System Preference</strong>: Respects user&#x27;s OS-level preference</li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="performance-optimizations">Performance Optimizations<a href="#performance-optimizations" class="anchor_q0b4 anchor" aria-label="Direct link to h2 &quot;Performance Optimizations&quot;">#</a><a href="#performance-optimizations" class="hash-link" aria-label="Direct link to performance-optimizations" title="Direct link to performance-optimizations">​</a></h2>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="loading">Loading<a href="#loading" class="anchor_q0b4 anchor" aria-label="Direct link to h3 &quot;Loading&quot;">#</a><a href="#loading" class="hash-link" aria-label="Direct link to loading" title="Direct link to loading">​</a></h3>
+<ul>
+<li><strong>Critical CSS</strong>: Above-the-fold styles inlined</li>
+<li><strong>Asset Optimization</strong>: Compressed images and minified code</li>
+<li><strong>Lazy Loading</strong>: Non-critical resources deferred</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="animations">Animations<a href="#animations" class="anchor_q0b4 anchor" aria-label="Direct link to h3 &quot;Animations&quot;">#</a><a href="#animations" class="hash-link" aria-label="Direct link to animations" title="Direct link to animations">​</a></h3>
+<ul>
+<li><strong>Hardware Accelerated</strong>: GPU-accelerated properties</li>
+<li><strong>Reduced Motion</strong>: Respects user preferences</li>
+<li><strong>Performance Budget</strong>: Minimal impact on frame rate</li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="accessibility-features">Accessibility Features<a href="#accessibility-features" class="anchor_q0b4 anchor" aria-label="Direct link to h2 &quot;Accessibility Features&quot;">#</a><a href="#accessibility-features" class="hash-link" aria-label="Direct link to accessibility-features" title="Direct link to accessibility-features">​</a></h2>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="keyboard-navigation">Keyboard Navigation<a href="#keyboard-navigation" class="anchor_q0b4 anchor" aria-label="Direct link to h3 &quot;Keyboard Navigation&quot;">#</a><a href="#keyboard-navigation" class="hash-link" aria-label="Direct link to keyboard-navigation" title="Direct link to keyboard-navigation">​</a></h3>
+<ul>
+<li><strong>Focus Management</strong>: Clear focus indicators</li>
+<li><strong>Logical Tab Order</strong>: Intuitive navigation sequence</li>
+<li><strong>Skip Links</strong>: Direct access to main content</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="screen-reader-support">Screen Reader Support<a href="#screen-reader-support" class="anchor_q0b4 anchor" aria-label="Direct link to h3 &quot;Screen Reader Support&quot;">#</a><a href="#screen-reader-support" class="hash-link" aria-label="Direct link to screen-reader-support" title="Direct link to screen-reader-support">​</a></h3>
+<ul>
+<li><strong>Proper Semantics</strong>: Correct HTML elements</li>
+<li><strong>ARIA Labels</strong>: Additional context for interactive elements</li>
+<li><strong>Alternative Text</strong>: Descriptive alt attributes</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="visual-accessibility">Visual Accessibility<a href="#visual-accessibility" class="anchor_q0b4 anchor" aria-label="Direct link to h3 &quot;Visual Accessibility&quot;">#</a><a href="#visual-accessibility" class="hash-link" aria-label="Direct link to visual-accessibility" title="Direct link to visual-accessibility">​</a></h3>
+<ul>
+<li><strong>Contrast Ratios</strong>: WCAG 2.1 AA compliance</li>
+<li><strong>Font Sizes</strong>: Readable minimum sizes</li>
+<li><strong>Color Independence</strong>: Information not conveyed by color alone</li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="implementation-notes">Implementation Notes<a href="#implementation-notes" class="anchor_q0b4 anchor" aria-label="Direct link to h2 &quot;Implementation Notes&quot;">#</a><a href="#implementation-notes" class="hash-link" aria-label="Direct link to implementation-notes" title="Direct link to implementation-notes">​</a></h2>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="technology-stack">Technology Stack<a href="#technology-stack" class="anchor_q0b4 anchor" aria-label="Direct link to h3 &quot;Technology Stack&quot;">#</a><a href="#technology-stack" class="hash-link" aria-label="Direct link to technology-stack" title="Direct link to technology-stack">​</a></h3>
+<ul>
+<li><strong>Framework</strong>: Docusaurus v3.1.0</li>
+<li><strong>Styling</strong>: CSS Modules and custom CSS</li>
+<li><strong>Components</strong>: React-based with TypeScript support</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="custom-components">Custom Components<a href="#custom-components" class="anchor_q0b4 anchor" aria-label="Direct link to h3 &quot;Custom Components&quot;">#</a><a href="#custom-components" class="hash-link" aria-label="Direct link to custom-components" title="Direct link to custom-components">​</a></h3>
+<ul>
+<li><strong>Theme Overrides</strong>: Extensive customization of default components</li>
+<li><strong>MDX Integration</strong>: Seamless component embedding</li>
+<li><strong>Performance</strong>: Optimized for fast loading</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="maintenance-considerations">Maintenance Considerations<a href="#maintenance-considerations" class="anchor_q0b4 anchor" aria-label="Direct link to h3 &quot;Maintenance Considerations&quot;">#</a><a href="#maintenance-considerations" class="hash-link" aria-label="Direct link to maintenance-considerations" title="Direct link to maintenance-considerations">​</a></h3>
+<ul>
+<li><strong>Modularity</strong>: Components designed for reuse</li>
+<li><strong>Scalability</strong>: Easy addition of new content</li>
+<li><strong>Documentation</strong>: Clear guidelines for contributors</li>
+</ul></div><footer class="theme-doc-footer docusaurus-mt-lg"><div class="theme-doc-footer-edit-meta-row row"><div class="col"><a href="https://github.com/PhysicalAI/PhysicalAI-and-Humanoid-Robotics-Book/edit/main/docs/ui-decisions.md" target="_blank" rel="noopener noreferrer" class="theme-edit-this-page"><svg fill="currentColor" height="20" width="20" viewBox="0 0 40 40" class="iconEdit_Z9Sw" aria-hidden="true"><g><path d="m34.5 11.7l-3 3.1-6.3-6.3 3.1-3q0.5-0.5 1.2-0.5t1.1 0.5l3.9 3.9q0.5 0.4 0.5 1.1t-0.5 1.2z m-29.5 17.1l18.4-18.5 6.3 6.3-18.4 18.4h-6.3v-6.2z"></path></g></svg>Edit this page</a></div><div class="col lastUpdated_vwxv"></div></div></footer></article><nav class="pagination-nav docusaurus-mt-lg" aria-label="Docs pages"></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#design-philosophy" class="table-of-contents__link toc-highlight">Design Philosophy</a></li><li><a href="#color-palette" class="table-of-contents__link toc-highlight">Color Palette</a><ul><li><a href="#primary-colors" class="table-of-contents__link toc-highlight">Primary Colors</a></li><li><a href="#accent-colors" class="table-of-contents__link toc-highlight">Accent Colors</a></li></ul></li><li><a href="#typography" class="table-of-contents__link toc-highlight">Typography</a><ul><li><a href="#font-families" class="table-of-contents__link toc-highlight">Font Families</a></li><li><a href="#hierarchy" class="table-of-contents__link toc-highlight">Hierarchy</a></li></ul></li><li><a href="#navigation-patterns" class="table-of-contents__link toc-highlight">Navigation Patterns</a><ul><li><a href="#sidebar-behavior" class="table-of-contents__link toc-highlight">Sidebar Behavior</a></li><li><a href="#breadcrumb-navigation" class="table-of-contents__link toc-highlight">Breadcrumb Navigation</a></li><li><a href="#table-of-contents" class="table-of-contents__link toc-highlight">Table of Contents</a></li></ul></li><li><a href="#component-library" class="table-of-contents__link toc-highlight">Component Library</a><ul><li><a href="#chapter-intro-blocks" class="table-of-contents__link toc-highlight">Chapter Intro Blocks</a></li><li><a href="#callout-blocks" class="table-of-contents__link toc-highlight">Callout Blocks</a></li><li><a href="#navigation-cards" class="table-of-contents__link toc-highlight">Navigation Cards</a></li></ul></li><li><a href="#interactive-elements" class="table-of-contents__link toc-highlight">Interactive Elements</a><ul><li><a href="#buttons" class="table-of-contents__link toc-highlight">Buttons</a></li><li><a href="#links" class="table-of-contents__link toc-highlight">Links</a></li><li><a href="#forms--inputs" class="table-of-contents__link toc-highlight">Forms &amp; Inputs</a></li></ul></li><li><a href="#responsive-design" class="table-of-contents__link toc-highlight">Responsive Design</a><ul><li><a href="#breakpoints" class="table-of-contents__link toc-highlight">Breakpoints</a></li><li><a href="#adaptive-features" class="table-of-contents__link toc-highlight">Adaptive Features</a></li></ul></li><li><a href="#dark-mode" class="table-of-contents__link toc-highlight">Dark Mode</a><ul><li><a href="#color-adjustments" class="table-of-contents__link toc-highlight">Color Adjustments</a></li><li><a href="#transition" class="table-of-contents__link toc-highlight">Transition</a></li></ul></li><li><a href="#performance-optimizations" class="table-of-contents__link toc-highlight">Performance Optimizations</a><ul><li><a href="#loading" class="table-of-contents__link toc-highlight">Loading</a></li><li><a href="#animations" class="table-of-contents__link toc-highlight">Animations</a></li></ul></li><li><a href="#accessibility-features" class="table-of-contents__link toc-highlight">Accessibility Features</a><ul><li><a href="#keyboard-navigation" class="table-of-contents__link toc-highlight">Keyboard Navigation</a></li><li><a href="#screen-reader-support" class="table-of-contents__link toc-highlight">Screen Reader Support</a></li><li><a href="#visual-accessibility" class="table-of-contents__link toc-highlight">Visual Accessibility</a></li></ul></li><li><a href="#implementation-notes" class="table-of-contents__link toc-highlight">Implementation Notes</a><ul><li><a href="#technology-stack" class="table-of-contents__link toc-highlight">Technology Stack</a></li><li><a href="#custom-components" class="table-of-contents__link toc-highlight">Custom Components</a></li><li><a href="#maintenance-considerations" class="table-of-contents__link toc-highlight">Maintenance Considerations</a></li></ul></li></ul></div></div></div></div></main></div></div></div><footer class="footer footer--dark"><div class="container container-fluid"><div class="row footer__links"><div class="col footer__col"><div class="footer__title">Modules</div><ul class="footer__items clean-list"><li class="footer__item"><a class="footer__link-item" href="/module1/">Module 1: The Robotic Nervous System</a></li><li class="footer__item"><a class="footer__link-item" href="/module2/">Module 2: The Digital Twin (Gazebo &amp; Unity)</a></li><li class="footer__item"><a class="footer__link-item" href="/module3/">Module 3: The AI-Robot Brain (NVIDIA Isaac™)</a></li><li class="footer__item"><a class="footer__link-item" href="/module4/">Module 4: Vision-Language-Action (VLA)</a></li></ul></div><div class="col footer__col"><div class="footer__title">Resources</div><ul class="footer__items clean-list"><li class="footer__item"><a class="footer__link-item" href="/">Documentation</a></li><li class="footer__item"><a href="https://github.com/PhysicalAI/PhysicalAI-and-Humanoid-Robotics-Book" target="_blank" rel="noopener noreferrer" class="footer__link-item">GitHub<svg width="13.5" height="13.5" aria-hidden="true" viewBox="0 0 24 24" class="iconExternalLink_nPIU"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"></path></svg></a></li></ul></div><div class="col footer__col"><div class="footer__title">Community</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://discord.gg/physicalai" target="_blank" rel="noopener noreferrer" class="footer__link-item">Discord<svg width="13.5" height="13.5" aria-hidden="true" viewBox="0 0 24 24" class="iconExternalLink_nPIU"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"></path></svg></a></li><li class="footer__item"><a href="https://twitter.com/physicalai" target="_blank" rel="noopener noreferrer" class="footer__link-item">Twitter<svg width="13.5" height="13.5" aria-hidden="true" viewBox="0 0 24 24" class="iconExternalLink_nPIU"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"></path></svg></a></li></ul></div></div><div class="footer__bottom text--center"><div class="footer__copyright">Copyright © 2026 Physical AI & Humanoid Robotics Book. Built with Docusaurus.</div></div></div></footer></div>
+</body>
+</html>
