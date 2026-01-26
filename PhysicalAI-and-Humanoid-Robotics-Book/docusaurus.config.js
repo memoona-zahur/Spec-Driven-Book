@@ -9,11 +9,10 @@ const config = {
   favicon: 'img/favicon.ico',
 
   // Set the production url of your site here
-  url: 'https://physicalai-humanoid-robotics-book.vercel.app',
+  url: 'https://memoona-zahur.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  // For Vercel deployment, use '/'
-  baseUrl: '/',
+  baseUrl: '/Spec-Driven-Book/',
 
   // GitHub pages deployment config.
   organizationName: 'memoona-zahur', // Usually your GitHub org/user name.
@@ -55,10 +54,10 @@ const config = {
       image: 'img/docusaurus-social-card.jpg',
       navbar: {
         title: 'Physical AI & Humanoid Robotics',
-        logo: {
-          alt: 'Physical AI Book Cover',
-          src: 'img/book-cover.png',
-        },
+        /* logo: {
+          alt: 'Physical AI Logo',
+          src: 'img/logo.svg',
+        }, */
         items: [
           {
             type: 'docSidebar',
