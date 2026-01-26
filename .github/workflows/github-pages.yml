@@ -2,9 +2,12 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [ main ]
+    branches: [ master ]  # Using 'master' branch as per your repository
   pull_request:
-    branches: [ main ]
+    branches: [ master ]
+
+permissions:
+  contents: write
 
 jobs:
   deploy:
@@ -41,6 +44,6 @@ jobs:
         # Build output to publish to the `gh-pages` branch:
         publish_dir: ./PhysicalAI-and-Humanoid-Robotics-Book/build
         # The following lines assign commit authorship to the official
-        # GH-Actions bot for deploys from the `main` branch:
+        # GH-Actions bot for deploys from the `master` branch:
         publish_branch: gh-pages
         force_orphan: true
