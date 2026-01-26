@@ -1,0 +1,146 @@
+/**
+ * Styles for the NavigationCard component
+ * Agent Factory-inspired design with clean typography and visual hierarchy
+ */
+
+.navigationCard {
+  margin: 2rem 0;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  transition: all 0.3s ease;
+}
+
+.navigationCard:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--card-shadow-hover);
+  border-color: var(--ifm-color-primary);
+}
+
+.navigationCard-next {
+  border-left: 4px solid var(--ifm-color-primary);
+}
+
+.navigationCard-previous {
+  border-right: 4px solid var(--ifm-color-primary);
+}
+
+.link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+
+.link:hover {
+  text-decoration: none;
+  color: inherit;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+}
+
+.direction {
+  display: flex;
+  align-items: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ifm-color-primary);
+  margin-bottom: 0.5rem;
+}
+
+.icon {
+  margin-right: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.directionText {
+  font-size: 0.75rem;
+}
+
+.title {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--ifm-color-primary);
+  line-height: 1.4;
+}
+
+.description {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--ifm-font-color-secondary);
+  line-height: 1.5;
+}
+
+.arrow {
+  font-size: 1.5rem;
+  margin-left: 1rem;
+  color: var(--ifm-color-primary);
+  opacity: 0;
+  transform: translateX(-10px);
+  transition: all 0.3s ease;
+}
+
+.navigationCard:hover .arrow {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .navigationCard {
+    margin: 1.5rem 0;
+  }
+
+  .link {
+    padding: 1.25rem;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .arrow {
+    align-self: flex-end;
+    margin-left: 0;
+    margin-top: 0.5rem;
+  }
+
+  .direction {
+    margin-bottom: 0.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .navigationCard {
+    margin: 1.25rem 0;
+  }
+
+  .link {
+    padding: 1rem;
+  }
+
+  .title {
+    font-size: 1rem;
+  }
+
+  .description {
+    font-size: 0.85rem;
+  }
+}
+
+/* Dark mode adjustments */
+[data-theme='dark'] .navigationCard:hover {
+  border-color: var(--ifm-color-primary-light);
+}
+
+[data-theme='dark'] .title {
+  color: var(--ifm-color-primary-light);
+}

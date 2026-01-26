@@ -1,0 +1,42 @@
+import React from 'react';
+import OriginalDocSidebarItem from '@theme-original/DocSidebarItem';
+import { useDocSidebarItemsExpandedState } from '@docusaurus/theme-common/internal';
+
+/**
+ * Enhanced DocSidebarItem component that adds Agent Factory-inspired
+ * visual indicators and improved collapse/expand behavior
+ */
+export default function DocSidebarItemEnhanced(props) {
+  const { expandedItem, setExpandedItem } = useDocSidebarItemsExpandedState();
+  const { item } = props;
+  const { href, children, collapsible } = item;
+  const hasChildren = Array.isArray(children);
+
+  // Toggle expanded state for collapsible items
+  const toggleExpanded = () => {
+    if (collapsible && hasChildren) {
+      setExpandedItem(expandedItem === item ? null : item);
+    }
+  };
+
+  // Determine if the current item is expanded
+  const isExpanded = expandedItem === item;
+
+  // Add custom classes for styling
+  const sidebarItemClasses = [
+    'menu__list-item',
+    isExpanded ? 'menu__list-item--expanded' : '',
+    hasChildren ? 'menu__list-item--has-children' : '',
+  ].filter(Boolean).join(' ');
+
+  return (
+    <li className={sidebarItemClasses}>
+      <OriginalDocSidebarItem
+        {...props}
+        onClick={collapsible ? toggleExpanded : undefined}
+        // Add custom props for styling
+        className={props.className || ''}
+      />
+    </li>
+  );
+}

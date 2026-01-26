@@ -1,0 +1,107 @@
+/**
+ * Styles for the DocPaginator component
+ * Agent Factory-inspired design with clean navigation cards
+ */
+
+.paginatorContainer {
+  margin-top: 4rem;
+  padding: 2rem 0;
+  border-top: 1px solid var(--border-subtle);
+  background: var(--ifm-background-surface-color);
+}
+
+.navCard {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  transition: all 0.3s ease;
+  border: 1px solid var(--border-subtle);
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.navCard:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--card-shadow-hover);
+  border-color: var(--ifm-color-primary);
+  text-decoration: none;
+  color: inherit;
+}
+
+.navCard::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+}
+
+.navCardPrev::before {
+  background: linear-gradient(90deg, var(--ifm-color-primary) 0%, #0066cc 100%);
+}
+
+.navCardNext::before {
+  background: linear-gradient(90deg, #0066cc 0%, var(--ifm-color-primary) 100%);
+}
+
+.navCardContent {
+  position: relative;
+  z-index: 1;
+}
+
+.navCardDirection {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ifm-color-primary);
+  margin-bottom: 0.75rem;
+}
+
+.navCardTitle {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--ifm-color-primary);
+  line-height: 1.4;
+}
+
+.navCardDescription {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--ifm-font-color-secondary);
+  line-height: 1.5;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .paginatorContainer {
+    margin-top: 3rem;
+    padding: 1.5rem 0;
+  }
+
+  .navCard {
+    padding: 1.25rem;
+  }
+
+  .navCardTitle {
+    font-size: 1rem;
+  }
+
+  .navCardDescription {
+    font-size: 0.85rem;
+  }
+}
+
+/* Dark mode adjustments */
+[data-theme='dark'] .navCard:hover {
+  border-color: var(--ifm-color-primary-light);
+}
+
+[data-theme='dark'] .navCardTitle {
+  color: var(--ifm-color-primary-light);
+}

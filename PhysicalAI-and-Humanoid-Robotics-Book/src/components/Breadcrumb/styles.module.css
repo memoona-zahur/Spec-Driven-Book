@@ -1,0 +1,69 @@
+/**
+ * Styles for the Breadcrumb component
+ * Agent Factory-inspired design with clean typography and subtle visual hierarchy
+ */
+
+.breadcrumbContainer {
+  margin-bottom: 1.5rem;
+}
+
+.breadcrumbList {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.breadcrumbListItem {
+  display: flex;
+  align-items: center;
+  font-size: 0.875rem;
+  color: var(--ifm-color-emphasis-600);
+}
+
+.breadcrumbSeparator {
+  margin: 0 0.5rem;
+  color: var(--ifm-color-emphasis-400);
+}
+
+.breadcrumbLink {
+  color: var(--ifm-color-primary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.breadcrumbLink:hover {
+  color: var(--ifm-color-primary-dark);
+  text-decoration: underline;
+}
+
+.breadcrumbCurrent {
+  color: var(--ifm-color-emphasis-800);
+  font-weight: 500;
+}
+
+/* Dark mode adjustments */
+[data-theme='dark'] .breadcrumbLink {
+  color: var(--ifm-color-primary-light);
+}
+
+[data-theme='dark'] .breadcrumbLink:hover {
+  color: var(--ifm-color-primary-lighter);
+}
+
+[data-theme='dark'] .breadcrumbCurrent {
+  color: var(--ifm-color-emphasis-200);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .breadcrumbContainer {
+    margin-bottom: 1rem;
+  }
+
+  .breadcrumbListItem {
+    font-size: 0.8rem;
+  }
+}

@@ -1,0 +1,45 @@
+/**
+ * Styles for the Heading component
+ * Agent Factory-inspired anchor links
+ */
+
+.anchor {
+  opacity: 0;
+  margin-left: 0.5rem;
+  transition: opacity 0.2s ease;
+  text-decoration: none;
+  color: var(--ifm-color-primary);
+  font-weight: normal;
+}
+
+.anchor:hover {
+  opacity: 1;
+  color: var(--ifm-color-primary);
+  text-decoration: none;
+}
+
+h1:hover .anchor,
+h2:hover .anchor,
+h3:hover .anchor,
+h4:hover .anchor,
+h5:hover .anchor,
+h6:hover .anchor {
+  opacity: 1;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .anchor {
+    opacity: 0.5;
+    font-size: 0.875rem;
+  }
+}
+
+/* Dark mode adjustments */
+[data-theme='dark'] .anchor {
+  color: var(--ifm-color-primary-light);
+}
+
+[data-theme='dark'] .anchor:hover {
+  color: var(--ifm-color-primary-lighter);
+}
