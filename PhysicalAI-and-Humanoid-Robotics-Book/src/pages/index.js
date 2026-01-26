@@ -40,7 +40,7 @@ function HomepageHeader() {
         {/* Right Column - Book Mockup */}
         <div className={styles.heroImage}>
           <img
-            src="/img/book-cover.png"
+            src="img/book-cover.png"
             alt="Physical AI and Humanoid Robotics Book"
             className={styles.bookMockup}
           />
